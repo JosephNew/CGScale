@@ -2,7 +2,9 @@
 
 **主号放大跑图，小号缩到屏幕一角。** 为《魔力宝贝》（CrossGate）玩家制作的 Windows 窗口工具。
 
-**[下载 v2.4 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v2.4/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v2.4)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
+**[下载 v2.4.1 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v2.4.1/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v2.4.1)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
+
+**QQ 交流群**　`1141107847`　欢迎交流使用心得，一起排查 Bug。
 
 **支持易玩通官服道具服 6.0 和怀旧服 3.0**，也可手动添加其他客户端。用原登录器开游戏，选择窗口和倍率即可。
 
@@ -25,7 +27,7 @@ Windows x64　·　永久免费　·　单文件免安装　·　无广告　·�
 >
 > 愿我们在更大的窗口里，继续曾经的冒险。
 
-![CGScale v2.4 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](./CGScale.png?v=2.4)
+![CGScale v2.4.1 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](./CGScale.png?v=2.4.1)
 
 *图中使用模拟数据。勾选最后两个窗口后，点击「开启缩放 (2)」只会调整这两个窗口，前三个保持原来的大小。*
 
@@ -130,6 +132,12 @@ Get-FileHash -LiteralPath .\CGScale.exe -Algorithm SHA256
 
 ## 遇到问题
 
-[查看全部版本](https://github.com/JosephNew/CGScale/releases)　·　[上一版 v2.3](https://github.com/JosephNew/CGScale/releases/tag/v2.3)
+**加入 QQ 群**　复制下方群号，在 QQ 里搜索并申请加入。也可以点击 CGScale 左上角的血瓶图标，在「关于」窗口点「复制群号」。
 
-请在 [Issues](https://github.com/JosephNew/CGScale/issues) 提供 Windows 版本、显卡型号、客户端界面、缩放倍率、是否开启补帧和复现步骤。截图请先遮挡角色名、聊天记录和账号信息。
+```text
+1141107847
+```
+
+[查看全部版本](https://github.com/JosephNew/CGScale/releases)　·　[上一版 v2.4](https://github.com/JosephNew/CGScale/releases/tag/v2.4)
+
+在群里或 [GitHub Issues](https://github.com/JosephNew/CGScale/issues) 反馈问题时，请提供 Windows 版本、显卡型号、客户端界面、缩放倍率、是否开启补帧和复现步骤。截图请先遮挡角色名、聊天记录和账号信息。
