@@ -29,7 +29,7 @@ Windows x64　·　永久免费　·　单文件免安装　·　无广告　·�
 
 ## v3.0 · 法兰之夜
 
-![CGScale v3.0 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](./CGScale.png?v=3.0)
+![CGScale v3.0 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](https://raw.githubusercontent.com/JosephNew/CGScale/b366dc654b24ee67361d844c70fb1eddc6adad7c/CGScale.png)
 
 *图中使用模拟数据。勾选最后两个窗口后，点击「开启缩放 (2)」只会调整这两个窗口，前三个保持原来的大小。*
 
