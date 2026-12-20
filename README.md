@@ -2,7 +2,7 @@
 
 **主号放大跑图，小号缩到屏幕一角。** 为《魔力宝贝》（CrossGate）玩家制作的 Windows 窗口工具。
 
-**[下载 v3.0.1 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v3.0.1/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v3.0.1)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
+**[下载 v3.0.2 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v3.0.2/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v3.0.2)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
 
 **运行前请先[核对原版](#如何认准原版)。** 只从 `JosephNew/CGScale` 的 Releases 下载。群文件或网盘里的同名程序即使图标相同，也请先核对 SHA-256。
 
@@ -125,20 +125,20 @@ CGScale 可以放在游戏目录以外。CGScale 综合窗口类型、进程名�
 - 点击管理器右上角的 GitHub 按钮才会调用默认浏览器打开项目主页。更新由你手动下载。
 - 程序通过 Windows 获取画面、临时调整窗口显示并转发鼠标操作。请遵守所在服务器的使用规则。
 
-### 核对 v3.0.1 的下载文件
+### 核对 v3.0.2 的下载文件
 
 请先确认浏览器地址是 [github.com/JosephNew/CGScale](https://github.com/JosephNew/CGScale)。在下载文件夹打开 PowerShell，粘贴下面两行。命令只读取本地文件，不运行 EXE，也不联网。
 
 ```powershell
-$expected = '22ec9faedc8451fa61cc08536bcf59d2be57e9ce21e6297e2723824f408c2792'
+$expected = '36c273b9cc5258664ff7be5340ceec19f9e6d2b529871890178106eec1621f2d'
 (Get-FileHash -LiteralPath '.\CGScale.exe' -Algorithm SHA256 -ErrorAction Stop).Hash -eq $expected
 ```
 
-- 返回 **True** 表示所选文件与 v3.0.1 发布附件一致。
-- 返回 **False** 或报错时请先不要运行。检查文件名和路径，必要时从[正式发布页](https://github.com/JosephNew/CGScale/releases/tag/v3.0.1)重新下载。
-- 此校验值仅适用于 v3.0.1。后续版本请以相应发布页附件旁的 SHA-256 为准。
+- 返回 **True** 表示所选文件与 v3.0.2 发布附件一致。
+- 返回 **False** 或报错时请先不要运行。检查文件名和路径，必要时从[正式发布页](https://github.com/JosephNew/CGScale/releases/tag/v3.0.2)重新下载。
+- 此校验值仅适用于 v3.0.2。后续版本请以相应发布页附件旁的 SHA-256 为准。
 
-CGScale 从 v3.0.1 开始对内部名称做了混淆。这只能增加阅读代码的难度，无法阻止仿冒。程序尚未进行 Windows 代码签名。请在运行前完成核对，图标和程序自身的提示不能证明来源。
+CGScale 从 v3.0.1 开始对内部名称做了混淆。v3.0.2 进一步预编译了缩放着色器，EXE 里不再附带这部分源码。这些措施能增加分析难度，无法阻止仿冒。程序尚未进行 Windows 代码签名。请在运行前完成核对，图标和程序自身的提示不能证明来源。
 
 <details>
 <summary>用 GitHub 发行证明核对附件（可选）</summary>
@@ -146,7 +146,7 @@ CGScale 从 v3.0.1 开始对内部名称做了混淆。这只能增加阅读代�
 仓库使用 [GitHub 不可变发布](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases)。如果你已安装支持此功能的 GitHub CLI，可用以下命令联网核对发行证明。联网的是 GitHub CLI，CGScale 不参与。
 
 ```powershell
-gh release verify-asset v3.0.1 ./CGScale.exe --repo JosephNew/CGScale
+gh release verify-asset v3.0.2 ./CGScale.exe --repo JosephNew/CGScale
 ```
 
 [查看 GitHub CLI 校验命令说明](https://cli.github.com/manual/gh_release_verify-asset)
