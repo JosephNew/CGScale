@@ -2,7 +2,7 @@
 
 **主号放大跑图，小号缩到屏幕一角。** 为《魔力宝贝》（CrossGate）玩家制作的 Windows 窗口工具。
 
-**[下载 v2.4.1 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v2.4.1/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v2.4.1)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
+**[下载 v3.0 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v3.0/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v3.0)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
 
 **QQ 交流群**　`1141107847`　欢迎交流使用心得，一起排查 Bug。
 
@@ -27,15 +27,21 @@ Windows x64　·　永久免费　·　单文件免安装　·　无广告　·�
 >
 > 愿我们在更大的窗口里，继续曾经的冒险。
 
-![CGScale v2.4.1 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](./CGScale.png?v=2.4.1)
+## v3.0 · 法兰之夜
+
+![CGScale v3.0 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](./CGScale.png?v=3.0)
 
 *图中使用模拟数据。勾选最后两个窗口后，点击「开启缩放 (2)」只会调整这两个窗口，前三个保持原来的大小。*
+
+- **切换屏幕**　点左侧的鼠宠筛选窗口。跨屏勾选会保留，点「仅看勾选」可以一起核对。
+- **快速操作**　双击一行开启或还原缩放。主号需要补帧、小号需要置顶，都可以在对应行单独设置。
+- **鼠王的礼物**　点左下角戴皇冠的鼠王，打开《法兰之夜》。点击「保存原图」即可得到 2560 × 1440 的壁纸。
 
 ## 黑块修复
 
 **人物脚下有黑底，花草周围一块黑，地面铺满黑色菱格？** 如果原游戏窗口里就能看到这些问题，或选择四档后提示退回一档，点管理器右上角的 **「黑块修复」**。画面正常时无需安装，普通缩放可以直接用。
 
-v2.4 把官服黑块和自架服四档启动问题放在同一处检测。面板会显示目标 EXE、绘图依据和同目录的其他客户端。支持检测更多 32 位《魔力宝贝》客户端，能否修复取决于实际绘图方式。
+官服黑块和自架服四档启动问题可以在同一处检测。面板会显示目标 EXE、绘图依据和同目录的其他客户端。支持检测更多 32 位《魔力宝贝》客户端，能否修复取决于实际绘图方式。
 
 | 修复前 · 地面和人物出现黑块 | 修复后 · 背景正常透出 |
 | :---: | :---: |
@@ -73,7 +79,7 @@ CGScale 内置 [DDrawCompat 0.7.2](https://github.com/narzoul/DDrawCompat/releas
 | 主号放大，小号缩到一角 | 分批设置倍率，或直接拖动各自的边框。每次新开缩放都使用当次选择的倍率。 |
 | 快速找到窗口 | 按 Ctrl + F 搜索标题、客户端或进程号（PID），点行尾的定位图标。 |
 | 主号始终在前面 | 点该行的「置顶」。可单独取消，也可勾选多个窗口批量操作。 |
-| 只给主号补帧 | 在主号缩放窗标题栏右击，勾选「运动补帧 ×2（实验）」。其他窗口默认关闭。 |
+| 只给主号补帧 | 在管理器中打开主号所在行的「补帧」开关，或右击缩放窗标题栏勾选「运动补帧 ×2（实验）」。 |
 
 **画面怎么选**　智能像素在整数倍下复制原像素，其他倍率会平滑处理像素边缘。喜欢硬边可以试试「最近邻」，放大到两倍以上还可以试试「斜线修整」。
 
@@ -138,6 +144,6 @@ Get-FileHash -LiteralPath .\CGScale.exe -Algorithm SHA256
 1141107847
 ```
 
-[查看全部版本](https://github.com/JosephNew/CGScale/releases)　·　[上一版 v2.4](https://github.com/JosephNew/CGScale/releases/tag/v2.4)
+[查看全部版本](https://github.com/JosephNew/CGScale/releases)　·　[上一版 v2.4.1](https://github.com/JosephNew/CGScale/releases/tag/v2.4.1)
 
 在群里或 [GitHub Issues](https://github.com/JosephNew/CGScale/issues) 反馈问题时，请提供 Windows 版本、显卡型号、客户端界面、缩放倍率、是否开启补帧和复现步骤。截图请先遮挡角色名、聊天记录和账号信息。
