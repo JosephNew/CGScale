@@ -2,7 +2,7 @@
 
 **主号放大跑图，小号缩到屏幕一角。** 为《魔力宝贝》（CrossGate）玩家制作的 Windows 窗口工具。
 
-**[下载 v3.0.2 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v3.0.2/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v3.0.2)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
+**[下载 v3.1.0 正式版 · CGScale.exe](https://github.com/JosephNew/CGScale/releases/download/v3.1.0/CGScale.exe)**　·　[版本说明与 SHA-256](https://github.com/JosephNew/CGScale/releases/tag/v3.1.0)　·　[反馈问题](https://github.com/JosephNew/CGScale/issues)
 
 **运行前请先[核对原版](#如何认准原版)。** 只从 `JosephNew/CGScale` 的 Releases 下载。群文件或网盘里的同名程序即使图标相同，也请先核对 SHA-256。
 
@@ -20,6 +20,7 @@
 | **[黑块修复](#黑块修复)** | 人物、花草有黑底，地面出现黑色菱格，或四档启动退回一档时，可检测图形兼容性。支持按客户端启用，默认关闭。 |
 | **运动补帧 ×2** | 跑图时在两帧之间插入中间帧，让地图滚动更连贯。实验功能，可只给主号开启。 |
 | **多窗口管理** | 支持 **10 开以上**，可单独调整每个窗口的大小，也可跨屏勾选后批量缩放。支持单独置顶和快速定位，未勾选的窗口保持原样。 |
+| **[离线诊断](#离线诊断)** | 点左上角的血瓶，记录缩放过程和黑块修复状态。报告可预览并保存到本机。 |
 | **指定客户端** | 自动识别不到游戏时，可以选择已打开的窗口或浏览客户端 EXE。添加一次，下次打开游戏时就能识别同一路径下的窗口。 |
 
 Windows x64　·　永久免费　·　单文件免安装　·　无广告　·　作者 **十年（血瓶）**
@@ -29,9 +30,9 @@ Windows x64　·　永久免费　·　单文件免安装　·　无广告　·�
 >
 > 愿我们在更大的窗口里，继续曾经的冒险。
 
-## v3.0 系列 · 法兰之夜
+## v3.1.0 · 法兰之夜
 
-![CGScale v3.0 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](https://raw.githubusercontent.com/JosephNew/CGScale/b366dc654b24ee67361d844c70fb1eddc6adad7c/CGScale.png)
+![CGScale v3.1.0 正式版管理器，右上角可检测黑块和四档启动问题、指定客户端，列表中有五个不同分辨率的游戏窗口](./CGScale.png?v=7845a238)
 
 *图中使用模拟数据。勾选最后两个窗口后，点击「开启缩放 (2)」只会调整这两个窗口，前三个保持原来的大小。*
 
@@ -125,18 +126,18 @@ CGScale 可以放在游戏目录以外。CGScale 综合窗口类型、进程名�
 - 点击管理器右上角的 GitHub 按钮才会调用默认浏览器打开项目主页。更新由你手动下载。
 - 程序通过 Windows 获取画面、临时调整窗口显示并转发鼠标操作。请遵守所在服务器的使用规则。
 
-### 核对 v3.0.2 的下载文件
+### 核对 v3.1.0 的下载文件
 
 请先确认浏览器地址是 [github.com/JosephNew/CGScale](https://github.com/JosephNew/CGScale)。在下载文件夹打开 PowerShell，粘贴下面两行。命令只读取本地文件，不运行 EXE，也不联网。
 
 ```powershell
-$expected = '36c273b9cc5258664ff7be5340ceec19f9e6d2b529871890178106eec1621f2d'
+$expected = '9e306db0ad77959fe4549733cbc1c736aa512caee69ee99391457a4c901e8993'
 (Get-FileHash -LiteralPath '.\CGScale.exe' -Algorithm SHA256 -ErrorAction Stop).Hash -eq $expected
 ```
 
-- 返回 **True** 表示所选文件与 v3.0.2 发布附件一致。
-- 返回 **False** 或报错时请先不要运行。检查文件名和路径，必要时从[正式发布页](https://github.com/JosephNew/CGScale/releases/tag/v3.0.2)重新下载。
-- 此校验值仅适用于 v3.0.2。后续版本请以相应发布页附件旁的 SHA-256 为准。
+- 返回 **True** 表示所选文件与 v3.1.0 发布附件一致。
+- 返回 **False** 或报错时请先不要运行。检查文件名和路径，必要时从[正式发布页](https://github.com/JosephNew/CGScale/releases/tag/v3.1.0)重新下载。
+- 此校验值仅适用于 v3.1.0。后续版本请以相应发布页附件旁的 SHA-256 为准。
 
 CGScale 从 v3.0.1 开始对内部名称做了混淆。v3.0.2 进一步预编译了缩放着色器，EXE 里不再附带这部分源码。这些措施能增加分析难度，无法阻止仿冒。程序尚未进行 Windows 代码签名。请在运行前完成核对，图标和程序自身的提示不能证明来源。
 
@@ -146,12 +147,27 @@ CGScale 从 v3.0.1 开始对内部名称做了混淆。v3.0.2 进一步预编译
 仓库使用 [GitHub 不可变发布](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases)。如果你已安装支持此功能的 GitHub CLI，可用以下命令联网核对发行证明。联网的是 GitHub CLI，CGScale 不参与。
 
 ```powershell
-gh release verify-asset v3.0.2 ./CGScale.exe --repo JosephNew/CGScale
+gh release verify-asset v3.1.0 ./CGScale.exe --repo JosephNew/CGScale
 ```
 
 [查看 GitHub CLI 校验命令说明](https://cli.github.com/manual/gh_release_verify-asset)
 
 </details>
+
+## 离线诊断
+
+**建议先开启诊断，再从头完整复现问题，保存报告后关闭诊断。**
+
+1. 点击左上角血瓶，选择「开启诊断」，点「返回管理器」。管理器底部会提示正在记录。
+2. 按平时的操作顺序重现问题。例如，遇到缩小异常时，先开启缩放，再调整到出问题的大小。遇到黑块时，选中受影响的游戏窗口，打开「黑块修复」并点「重新检测」。无需为诊断重装组件。
+3. 再次点血瓶，选择「生成报告…」。核对预览内容，点「保存报告…」，保存为 TXT 文件。
+4. 点「关闭诊断」。如需反馈，请自行将 TXT 发给作者，并说明游戏版本、画质档位和具体看到的现象。
+
+![点击血瓶后可开启离线诊断，并在复现问题后生成报告](./CGScale-diagnostics.png)
+
+诊断默认关闭。诊断记录显示环境、已识别游戏窗口的尺寸和缩放状态、取图统计、图形兼容检测结果及部分错误码。窗口以临时编号区分。报告不含截图、角色名、聊天、窗口标题或完整路径。CGScale 不会自动上传报告。
+
+临时记录只保存在内存中，最多保留最近 2,000 条事件。关闭诊断或退出 CGScale 会清空临时记录，已保存的文件会保留。
 
 ## 遇到问题
 
@@ -163,4 +179,4 @@ gh release verify-asset v3.0.2 ./CGScale.exe --repo JosephNew/CGScale
 
 [查看最新正式版](https://github.com/JosephNew/CGScale/releases/latest)
 
-在群里或 [GitHub Issues](https://github.com/JosephNew/CGScale/issues) 反馈问题时，请提供 Windows 版本、显卡型号、客户端界面、缩放倍率、是否开启补帧和复现步骤。截图请先遮挡角色名、聊天记录和账号信息。
+在群里或 [GitHub Issues](https://github.com/JosephNew/CGScale/issues) 反馈问题时，请说明客户端、画质档位、复现步骤和你看到的现象。也可以附上核对过的[离线诊断报告](#离线诊断)。截图请先遮挡角色名、聊天记录和账号信息。
